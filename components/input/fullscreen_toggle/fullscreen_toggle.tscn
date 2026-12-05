@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://djkh4a3x5bk18"]
+
+[ext_resource type="Script" uid="uid://du4m0gvg2n7fk" path="res://lib/components/input/fullscreen_toggle/fullscreen_toggle.gd" id="1_wolkn"]
+
+[node name="FullscreenToggle" type="Node" unique_id=1068221507]
+process_mode = 3
+script = ExtResource("1_wolkn")
